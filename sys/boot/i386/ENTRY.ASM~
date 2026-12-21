@@ -29,7 +29,7 @@ _start: ; carregue no final dela.
     	int 0x13
 	jc @AhDrogaErro
 	
-	jmp 0x0000:0x8000
+	jmp 0x0000:0x8513
 	
 @AhDrogaErro: ; printa string em erro.
 	mov si, MensagemErro
@@ -66,7 +66,7 @@ DAP: ; para carregar!
     dw 0x8000             
     dw 0x0000             
     ;dq 537 ; onde o primeiro byte do carregador fica.     
-    dq 186496 ; onde o primeiro byte do carregador fica.     
+    dq 2391 ; onde o primeiro byte do carregador fica.     
 
 times 420-($-$$) db 0
 dw 0AA55h
