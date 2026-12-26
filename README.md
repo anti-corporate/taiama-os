@@ -1,6 +1,13 @@
 # Bem vindo ao Taiamã!
 
-![Logo do sistema operacional; uái](img/logo.bmp)
+[![Linguagem mais usada](https://img.shields.io/github/languages/top/anti-corporate/taiama-os?label=Assembly)](https://github.com/anti-corporate/taiama-os/Makefile)
+[![Licensa](https://img.shields.io/github/license/anti-corporate/taiama-os)](https://github.com/anti-corporate/taiama-os/LICENSE)
+[![Contribuídores](https://img.shields.io/github/contributors/anti-corporate/taiama-os)](https://github.com/anti-corporate/taiama-os/graphs/contributors)
+[![Frequência de "commits"](https://img.shields.io/github/commit-activity/m/anti-corporate/taiama-os)](https://github.com/anti-corporate/taiama-os/commits)
+![Estrelas](https://img.shields.io/github/stars/anti-corporate/taiama-os)
+![Status atual](https://img.shields.io/badge/status-em%20desenvolvimento-brightgreen)
+
+![Logo do sistema operacional; uái!](img/logo.bmp)
 
 O sistema operacional **Taiamã** é o maior, mais amplo, mais livre, e o melhor de tudo incorporado como
 um sistema, ele supera qualquer um que venha antes dele, e antes de dizer que estou a exagerar, estás
@@ -20,11 +27,11 @@ ilusão, podes fazer o mesmo em **C** se fostes mais sábio, **Linus Torvalds** 
 nas duas grandes línguas, bem-aventurado, e sabía a differença de um **Master Boot Record** e um bootloader.
 
 Enfim; chega d'isto e bora falar d'o sistema, estes são os seus *specs*:
-    A arquitetúra é a partír d'o Intel 8086.
-    A memória mínima é menos ou igualáda a um gigabyte.
-    O espaço mínimo é seiscentos megabytes.
-    És reccomendável mais de sessenta e quatro megabytes de memória de vídeo.
-    E sessenta e quatro bits na arquitetúra.
-    Ah; e tenha certeza de que o firmware é **BIOS**; ainda não suportamos **UEFI**.
+-    A arquitetúra é a partír d'a AMD x86_64.
+-    A memória mínima é menos ou igualáda a um gigabyte.
+-    O espaço mínimo é seiscentos megabytes.
+-    És reccomendável mais de sessenta e quatro megabytes de memória de vídeo + VESA/VBE.
+-    E sessenta e quatro bits na arquitetúra.
+-    Ah; e tenha certeza de que o firmware é **BIOS**; ainda não suportamos **UEFI**.
 
     
